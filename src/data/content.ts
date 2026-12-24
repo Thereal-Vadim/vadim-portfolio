@@ -1322,7 +1322,7 @@ export const amberPage = {
     "Amber was designed and built end-to-end as **a real-time coordination app for event crews.** On the surface, it feels quiet and immediate. Underneath, it runs live Firestore sync, Mapbox GPS tracking, role-based permissions, and two distinct interfaces tailored to a producer's laptop and a stagehand's phone.",
   ],
   hero: {
-    photo: amberAsset("hero-v2.png"),
+    photo: amberAsset("hero-v3.png"),
     photoAlt: "Amber desktop live board paired with a mobile crew view inside an iPhone 16 Pro frame",
   },
   crossPlatform: {
@@ -1332,7 +1332,7 @@ export const amberPage = {
       "On phones, it drops into **a thumb-first PWA** designed for one-handed use on a loud floor. Navigation lives inside safe-area bounds, secondary flows slide up in **Vaul spring sheets** that scale the background softly, and the same event state stays synchronized across both surfaces via Zustand and Firestore.",
     ],
     phone: {
-      src: amberAsset("phone-float-v2.png"),
+      src: amberAsset("phone-float-v3.png"),
       alt: "Amber mobile live board framed inside an iPhone 16 Pro showing the live clock, crew status, and Mapbox venue map",
       width: 960,
       height: 1920,
@@ -1360,14 +1360,14 @@ export const amberPage = {
     ],
     rows: [
       {
-        src: amberAsset("mobile-grid-1.png"),
+        src: amberAsset("mobile-grid-1-v3.png"),
         alt: "Three iPhone 16 Pro screens showing Amber crew list with status filters, status picker sheet, and QR invite sheet with permissions",
         label: "Crew roster & filters · Status picker · QR invite & role permissions",
         width: 2880,
         height: 1180,
       },
       {
-        src: amberAsset("mobile-grid-2.png"),
+        src: amberAsset("mobile-grid-2-v3.png"),
         alt: "Three iPhone 16 Pro screens showing Amber live event board, create event flow, and settings sheet with archive",
         label: "Live event board · Event creation flow · Settings & archive",
         width: 2880,
@@ -1440,14 +1440,14 @@ export const amberPage = {
         height: 1400,
       },
       {
-        src: amberAsset("theme-mobile-dark-v2.png"),
+        src: amberAsset("theme-mobile-dark-v3.png"),
         alt: "Amber mobile home screen in Dark mode inside an iPhone 16 Pro frame",
         label: "Mobile Dark",
         width: 1200,
         height: 1400,
       },
       {
-        src: amberAsset("theme-mobile-light-v2.png"),
+        src: amberAsset("theme-mobile-light-v3.png"),
         alt: "Amber mobile home screen in Light mode inside an iPhone 16 Pro frame",
         label: "Mobile Light",
         width: 1200,
