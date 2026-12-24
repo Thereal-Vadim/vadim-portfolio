@@ -1322,7 +1322,7 @@ export const amberPage = {
     "Amber was designed and built end-to-end as **a real-time coordination app for event crews.** On the surface, it feels quiet and immediate. Underneath, it runs live Firestore sync, Mapbox GPS tracking, role-based permissions, and two distinct interfaces tailored to a producer's laptop and a stagehand's phone.",
   ],
   hero: {
-    photo: amberAsset("hero-v3.png"),
+    photo: amberAsset("hero-v4.png"),
     photoAlt: "Amber desktop live board paired with a mobile crew view inside an iPhone 16 Pro frame",
   },
   crossPlatform: {
@@ -1339,13 +1339,13 @@ export const amberPage = {
     },
     shots: [
       {
-        src: amberAsset("device-hub-v2.png"),
+        src: amberAsset("device-hub-v4.png"),
         alt: "Amber desktop events hub showing live and upcoming event cards",
         width: 1920,
         height: 1440,
       },
       {
-        src: amberAsset("device-schedule-v2.png"),
+        src: amberAsset("device-schedule-v4.png"),
         alt: "Amber desktop crew schedule grid with color-coded blocks and live NOW marker",
         width: 1920,
         height: 1440,
@@ -1382,7 +1382,7 @@ export const amberPage = {
       "Crew readiness reads at a glance through **four semantic statuses**—On site (green), In transit (blue), Ready (yellow), and Gathering (purple)—paired with live phase dots for active and upcoming events. Every clock, time chip, travel duration, distance, and invite slot uses **tabular numerals** so shifting numbers never jitter on screen.",
     ],
     monitor: {
-      src: amberAsset("monitor-v2.png"),
+      src: amberAsset("monitor-v4.png"),
       alt: "Amber desktop live board command center displayed on a studio monitor",
       width: 2880,
       height: 2080,
@@ -1396,21 +1396,21 @@ export const amberPage = {
     ],
     items: [
       {
-        src: amberAsset("flow-live-v2.png"),
+        src: amberAsset("flow-live-v4.png"),
         alt: "Amber live board with Mapbox venue map, crew pins, and status filters",
         label: "Live board with Mapbox route and crew status",
         width: 1440,
         height: 1000,
       },
       {
-        src: amberAsset("flow-schedule-v2.png"),
+        src: amberAsset("flow-schedule-v4.png"),
         alt: "Amber drag-and-drop schedule editor with preset locations and travel gaps",
         label: "Drag-and-drop schedule and travel gaps",
         width: 1440,
         height: 1000,
       },
       {
-        src: amberAsset("flow-invite-v2.png"),
+        src: amberAsset("flow-invite-v4.png"),
         alt: "Amber crew invite modal with QR code, 6-character code, and permissions",
         label: "QR code, 6-char invite, and role permissions",
         width: 1440,
@@ -1426,14 +1426,14 @@ export const amberPage = {
     ],
     themes: [
       {
-        src: amberAsset("theme-desktop-dark-v2.png"),
+        src: amberAsset("theme-desktop-dark-v4.png"),
         alt: "Amber desktop live board in Dark mode",
         label: "Desktop Dark",
         width: 1200,
         height: 1400,
       },
       {
-        src: amberAsset("theme-desktop-light-v2.png"),
+        src: amberAsset("theme-desktop-light-v4.png"),
         alt: "Amber desktop live board in Light mode",
         label: "Desktop Light",
         width: 1200,

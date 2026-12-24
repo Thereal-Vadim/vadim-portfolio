@@ -75,7 +75,7 @@ export const notableWorkShowcases: NotableWorkShowcase[] = [
       {
         label: "Amber",
         href: "/work/amber",
-        previewImage: "/images/projects/amber/preview-home-v3.jpg",
+        previewImage: "/images/projects/amber/preview-home-v4.jpg",
         previewCaption:
           "Real-time show-day coordination app built for an event agency—dual desktop/mobile UI, Mapbox GPS, Firestore sync, and drag-and-drop scheduling.",
       },
