@@ -2,6 +2,7 @@
 
 import { brandingPage, pricingNote } from "@/data/content";
 import { AnimatedTitle } from "@/components/ui/AnimatedTitle";
+import { ServiceFaq } from "@/components/sections/ServiceFaq";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 
 export function BrandingPageSection() {
@@ -79,6 +80,8 @@ export function BrandingPageSection() {
               ))}
             </div>
           </div>
+
+          <ServiceFaq items={brandingPage.faq} />
 
           <div className="pricing-note service-page-pricing">
             <div>

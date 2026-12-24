@@ -146,14 +146,29 @@ export function MSMAcademySection() {
                 <div className="work-page-phones">
                   {page.mobile.phones.map((phone) => (
                     <figure key={phone.src} className="work-page-phone">
-                      <Image
-                        src={phone.src}
-                        alt={phone.alt}
-                        width={phone.width}
-                        height={phone.height}
-                        className="work-page-image"
-                        sizes="(min-width: 768px) 18rem, 45vw"
-                      />
+                      {phone.src.endsWith(".mp4") ? (
+                        <video
+                          className="work-page-image"
+                          src={phone.src}
+                          width={phone.width}
+                          height={phone.height}
+                          autoPlay
+                          muted
+                          loop
+                          playsInline
+                          preload="auto"
+                          aria-label={phone.alt}
+                        />
+                      ) : (
+                        <Image
+                          src={phone.src}
+                          alt={phone.alt}
+                          width={phone.width}
+                          height={phone.height}
+                          className="work-page-image"
+                          sizes="(min-width: 768px) 18rem, 45vw"
+                        />
+                      )}
                     </figure>
                   ))}
                 </div>
@@ -172,8 +187,15 @@ export function MSMAcademySection() {
                     ))}
                   </div>
                 </div>
-                {page.print.images.map((image) => (
-                  <figure key={image.src} className="work-page-frame">
+                {page.print.images.map((image, index) => (
+                  <figure
+                    key={image.src}
+                    className={
+                      index === 0 || index === 2 || index === 3
+                        ? "work-page-frame work-page-frame--fill"
+                        : "work-page-frame"
+                    }
+                  >
                     <Image
                       src={image.src}
                       alt={image.alt}

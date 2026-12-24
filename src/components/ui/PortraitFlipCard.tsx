@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useRef } from "react";
 import { usePortraitFlip } from "@/hooks/usePortraitFlip";
 
-const PORTRAIT_SRC = "/images/vadim-portrait.png";
+const PORTRAIT_SRC = "/images/vadim-portrait.jpg";
 
 type PortraitFlipCardProps = {
   className?: string;

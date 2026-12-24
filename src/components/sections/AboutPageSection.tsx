@@ -48,7 +48,7 @@ export function AboutPageSection() {
             <div className="about-page-portrait">
               <div className="about-page-portrait-frame">
                 <Image
-                  src="/images/vadim-portrait.png"
+                  src="/images/vadim-portrait.jpg"
                   alt="Vadim Filatov"
                   fill
                   priority

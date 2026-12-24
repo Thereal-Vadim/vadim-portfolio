@@ -36,21 +36,21 @@ export const notableWorkShowcases: NotableWorkShowcase[] = [
     items: [
       {
         label: "LaRose432",
-        href: "https://larose432.com/",
-        previewImage: "/images/projects/larose432.webp",
+        href: "/work/larose432",
+        previewImage: "/images/projects/larose432/preview.jpg",
         previewCaption:
           "40% more reservation inquiries and 35% stronger brand recognition online",
       },
       {
         label: "Beli.Kova Photography",
-        href: "https://belikova.site/",
+        href: "/work/beli-kova",
         previewImage: "/images/projects/belikova.webp",
         previewCaption:
           "Brought 10+ commercial shoots and 1 medium business on retainer",
       },
       {
         label: "Koptsev Video Producing",
-        href: "https://allen-website-522670376091.us-west1.run.app/",
+        href: "/work/koptsev",
         previewImage: "/images/projects/koptsev.webp",
         previewCaption:
           "45% more client inquiries and 50% higher studio visibility online",
@@ -73,6 +73,13 @@ export const notableWorkShowcases: NotableWorkShowcase[] = [
         previewCaption: "Finance tracker - complex inputs, without a complex interface",
       },
       {
+        label: "Amber",
+        href: "/work/amber",
+        previewImage: "/images/projects/amber/preview-home-v2.jpg",
+        previewCaption:
+          "Real-time show-day coordination app built for an event agency—dual desktop/mobile UI, Mapbox GPS, Firestore sync, and drag-and-drop scheduling.",
+      },
+      {
         label: "Gymini",
         href: "/work/gymini",
         previewImage: "/images/projects/gymini/preview-home.jpg",
@@ -92,19 +99,19 @@ export const notableWorkShowcases: NotableWorkShowcase[] = [
       {
         label: "Efsy",
         href: "/work/efsy",
-        previewImage: "/images/projects/efsy/preview-case.jpg",
-        previewCaption: "Logo, menus, posters, Instagram and the guest app",
+        previewImage: "/images/projects/efsy/preview-card.jpg",
+        previewCaption: "Brand book applied: menus, posters, Instagram and the guest app",
       },
       {
         label: "MSM Academy",
         href: "/work/msm-academy",
-        previewImage: "/images/projects/msm-academy/preview-home.jpg",
+        previewImage: "/images/projects/msm-academy/preview-card.jpg",
         previewCaption: "Brand system, mobile web, brochures and English in Dubai",
       },
       {
         label: "Football Academy",
         href: "/work/football-academy",
-        previewImage: "/images/projects/football-academy/preview-home.jpg",
+        previewImage: "/images/projects/football-academy/preview-card.jpg",
         previewCaption: "Lockups, brochures, Instagram and the desktop site",
       },
     ],

@@ -101,7 +101,7 @@ export function siteJsonLd() {
         jobTitle: "UI/UX Engineer and Visual Designer",
         url,
         email: `mailto:${siteEmail}`,
-        image: absoluteUrl("/images/vadim-portrait.png"),
+        image: absoluteUrl("/images/vadim-portrait.jpg"),
         address: {
           "@type": "PostalAddress",
           addressLocality: "Prague",
@@ -148,6 +148,26 @@ export function siteJsonLd() {
         publisher: { "@id": `${url}/#person` },
       },
     ],
+  };
+}
+
+export type FaqEntry = {
+  question: string;
+  answer: string;
+};
+
+export function faqJsonLd(items: readonly FaqEntry[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
   };
 }
 

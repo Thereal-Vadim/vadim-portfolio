@@ -1,7 +1,8 @@
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DevelopmentPageSection } from "@/components/sections/DevelopmentPageSection";
-import { breadcrumbJsonLd, pageMetadata } from "@/lib/site";
+import { developmentPage } from "@/data/content";
+import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Development",
@@ -19,6 +20,7 @@ export default function DevelopmentPage() {
           { name: "Development", path: "/services/development" },
         ])}
       />
+      <JsonLd data={faqJsonLd(developmentPage.faq)} />
       <DevelopmentPageSection />
       <Footer />
     </>

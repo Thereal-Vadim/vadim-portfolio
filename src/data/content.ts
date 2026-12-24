@@ -58,7 +58,7 @@ export const services = [
     linkText: "how I build",
     animation:
       "https://cdn.prod.website-files.com/6a11b855a3b0df7cae8adcad/6a170ab2884d0f352aa58494_24cc364bf4c1eb2a1c7e5d35f98636b2_Webflow.riv.json",
-    animationType: "lottie" as const,
+    animationType: "lottie" as "lottie" | "rive",
   },
   {
     eyebrow: "Branding",
@@ -69,7 +69,7 @@ export const services = [
     linkText: "build your brand",
     animation:
       "https://cdn.prod.website-files.com/6a11b855a3b0df7cae8adcad/6a171210070156fbb2601262_eb05fd2bf6a2a484a860168520c10ec1_Branding.json",
-    animationType: "lottie" as const,
+    animationType: "lottie" as "lottie" | "rive",
   },
   {
     eyebrow: "UI/UX Design",
@@ -80,7 +80,7 @@ export const services = [
     linkText: "explore the work",
     animation:
       "https://cdn.prod.website-files.com/6a11b855a3b0df7cae8adcad/6a170e20119cab63a7c38f89_bf63a37647ea3f3bf217e02d9392dd6d_Design.json",
-    animationType: "lottie" as const,
+    animationType: "lottie" as "lottie" | "rive",
   },
 ];
 
@@ -278,21 +278,38 @@ export const developmentPage = {
       label: "LaRose432",
       kind: "Website",
       caption:
-        "A live hospitality site I designed and built end to end - brand, booking path and production code as one piece.",
-      href: "https://larose432.com/",
+        "Result: a live hospitality site at larose432.com. Brand, booking path, and production code shipped as one piece.",
+      href: "/work/larose432",
     },
     {
       label: "Gymini",
       kind: "iOS app",
       caption:
-        "A native iOS product I designed and developed in Swift - from first open through the flows people actually keep.",
+        "Result: a native iOS training app in Swift, designed and built by the same person, from first open through the workout flows.",
       href: "/work/gymini",
     },
     {
       label: "ComiX Reader",
       kind: "Telegram Mini App",
       caption:
-        "A Mini App for reading comics inside Telegram - a real product in the chat, not a Figma prototype.",
+        "Result: a Telegram Mini App for reading comics inside the chat, with a working frontend and API, not a prototype file.",
+    },
+  ],
+  faq: [
+    {
+      question: "Who makes Telegram Mini Apps?",
+      answer:
+        "Vadim Filatov, in Prague, designs and builds Telegram Mini Apps in React, Vite, Node.js, and the Telegram API. A Mini App starts at 100€ and from 1 week, and includes the frontend and API. ComiX Reader is a Mini App for reading comics inside Telegram.",
+    },
+    {
+      question: "Who can make a website for a café in Prague?",
+      answer:
+        "Vadim Filatov. For Efsy, a café and evening bar in Prague’s Žižkov, he used the brand book and its logo, then designed menus, posters, Instagram, and the guest loyalty app. The café is live at efsy.cz. A production website in Next.js, React, and TypeScript starts at 1 000€ and from 2 weeks.",
+    },
+    {
+      question: "How much does a website, an iOS app, or a Mini App cost?",
+      answer:
+        "Websites start at 1 000€. Native iOS apps in Swift start at 3 000€. Telegram Mini Apps start at 100€. The first conversation ends with one estimate for the agreed scope.",
     },
   ],
 };
@@ -362,20 +379,37 @@ export const brandingPage = {
     {
       label: "Efsy",
       caption:
-        "A visual language for a Prague café and evening bar - logo, menus, posters, Instagram, app and event graphics as one.",
+        "Result: the existing brand book and logo applied across a Prague café and evening bar in Žižkov - printed and digital menus, posters, Instagram, a guest loyalty app, and event graphics. Live at efsy.cz.",
       href: "/work/efsy",
     },
     {
       label: "MSM Academy / English in Dubai",
       caption:
-        "One identity system for the academy, including the English in Dubai launch - mark, type and materials built from the ground up.",
+        "Result: a brand system for MSM Academy in Dubai, including the English in Dubai launch — mark, type, mobile web, brochures, and badges. Live at msmdubai.ae.",
       href: "/work/msm-academy",
     },
     {
       label: "Football Academy",
       caption:
-        "One design language for a sports brand - logo, materials and web speaking the same way.",
+        "Result: identity, brochures, Instagram, and a desktop site for MSM Football Academy in Prague. Live at fcmsm.eu.",
       href: "/work/football-academy",
+    },
+  ],
+  faq: [
+    {
+      question: "Who will make a website and a brand for a café in Prague?",
+      answer:
+        "Vadim Filatov, a UI/UX engineer and visual designer based in Prague. For Efsy, a café and evening bar in Žižkov, he used the brand book and its logo, then designed menus, posters, Instagram, a guest loyalty app, and event graphics. The café is live at efsy.cz. A logo starts at 50€. A brand system starts at 400€.",
+    },
+    {
+      question: "How much does branding cost?",
+      answer:
+        "A logo starts at 50€. A brand system — type, color, grid, and usage rules — starts at 400€. Product photography is 75€ per hour. AI photo sets start at 50€. A social identity, with feed, stories, and covers, starts at 100€.",
+    },
+    {
+      question: "What does a café brand project include?",
+      answer:
+        "For Efsy in Prague the logo and brand book were already set. The work covered printed and digital menus, posters, Instagram covers, the loyalty app, and event dressing. Day service and the evening bar use one language, not two brands.",
     },
   ],
 };
@@ -445,20 +479,37 @@ export const designPage = {
     {
       label: "GrossGrowth",
       caption:
-        "A data-heavy utility designed around clear navigation - complex inputs, without a complex interface.",
+        "Result: a finance tracker whose navigation stays readable when the inputs are complex. The interface is the product, not a chart dashboard.",
       href: "/work/grossgrowth",
     },
     {
       label: "LaRose432",
       caption:
-        "A refined booking experience: the brand stays visible, the path to a reservation stays short.",
-      href: "https://larose432.com/",
+        "Result: a short path from the brand to a reservation, live at larose432.com.",
+      href: "/work/larose432",
     },
     {
       label: "Gymini",
       caption:
-        "A human-centric product flow - from first open to a habit people can actually keep.",
+        "Result: the first-open flow of an iOS training app, designed through the states people actually use.",
       href: "/work/gymini",
+    },
+  ],
+  faq: [
+    {
+      question: "How much does UX/UI design cost?",
+      answer:
+        "UX/UI design for a product from scratch starts at 700€. Website design starts at 500€. App design starts at 700€. A redesign starts at 300€. A design system starts at 500€. These are starting prices. The estimate matches the scope.",
+    },
+    {
+      question: "Who designs the interface and can also build it?",
+      answer:
+        "Vadim Filatov, in Prague. UI/UX design and production code are the same practice: React, Next.js, and Swift. The approved screens are what ships, not a Figma file handed to someone else.",
+    },
+    {
+      question: "What did a UX project actually ship?",
+      answer:
+        "LaRose432 is a hospitality booking site, live at larose432.com, with a short path from the brand to a reservation. GrossGrowth is a finance tracker designed so complex inputs stay readable.",
     },
   ],
 };
@@ -480,26 +531,80 @@ export const blogPosts = [
   {
     slug: "from-interface-to-production-code",
     category: "Development",
-    status: "Draft",
+    status: "Note",
     title: "From interface design to production-ready code.",
     excerpt:
-      "Websites, web apps, Telegram bots and native apps - designed and built as production-ready code. React, Next.js, Python and Swift, without a clumsy developer handoff.",
+      "Websites, web apps, Telegram Mini Apps and native iOS - designed and built as production code. React, Next.js and Swift, without a handoff.",
+    quote: "Figma is where I think, not where the work ends.",
+    sections: [
+      {
+        num: "01",
+        title: "The right surface",
+        text: "A website, a native iOS app, or a Telegram Mini App. We pick the form that fits the job, then I write that code. Web in Next.js, React, and TypeScript starts at 1 000€, from 2 weeks. Native iOS in Swift starts at 3 000€, from 4 weeks. A Mini App starts at 100€, from 1 week.",
+      },
+      {
+        num: "02",
+        title: "Design that ships",
+        text: "Layout, states, and logic land in the product. There is no file left for another developer to interpret. LaRose432 is live at larose432.com. Gymini is a native training app in Swift. ComiX Reader is a Mini App for reading comics inside Telegram, with a working frontend and API.",
+      },
+      {
+        num: "03",
+        title: "Built to grow",
+        text: "The structure is made so a flow, a screen, or a Mini App can be added later without starting over. The first conversation ends with one estimate for the agreed scope.",
+      },
+    ],
   },
   {
     slug: "visual-languages-simplicity-trust",
     category: "Branding",
-    status: "Draft",
+    status: "Note",
     title: "Visual languages built on simplicity and trust.",
     excerpt:
-      "Strategy and corporate identity that communicate what your business stands for. Crafting clean, structured visual systems that look professional, maintain total clarity, and drive engagement from launch day onward.",
+      "Logo, system, product shots, and social identity as one language. A mark, the photos, and the feed should look like they came from the same person.",
+    quote: "A brand only feels real when every touchpoint speaks the same language.",
+    sections: [
+      {
+        num: "01",
+        title: "Identity, not a mark",
+        text: "Sign, type, color, grid, and the rules that let you make the tenth piece without calling me back. A logo starts at 50€. A brand system starts at 400€. The system stays small enough that people actually use it.",
+      },
+      {
+        num: "02",
+        title: "One language across touchpoints",
+        text: "Website, brochure, social. One tone, not three designs that happen to share a name. Product photography is 75€ per hour. AI photo sets start at 50€. A social identity, with feed, stories, and covers, starts at 100€.",
+      },
+      {
+        num: "03",
+        title: "Used in the room",
+        text: "Efsy is a Prague café and evening bar in Žižkov where the brand book and logo were already in place: menus, posters, Instagram, a guest loyalty app, and event graphics follow that system, live at efsy.cz. MSM Academy in Dubai and Football Academy in Prague use the same idea. The mark, the print, and the site are one language.",
+      },
+    ],
   },
   {
     slug: "interfaces-that-work-as-hard",
     category: "UI/UX Design",
-    status: "Draft",
+    status: "Note",
     title: "Interfaces that work as hard as your business.",
     excerpt:
-      "Designing human-centric digital products and high-converting websites. From complex data utilities like GrossGrowth to refined, aesthetic web experiences like Larose 432 - focused entirely on clear navigation and user flow.",
+      "UX/UI, websites, apps, redesigns, and design systems. The path comes first. The screen is what people finish, not a mockup that waits for someone else.",
+    quote: "I design the path, not just the screen.",
+    sections: [
+      {
+        num: "01",
+        title: "Structure before decoration",
+        text: "Hierarchy, paths, and empty states come first. Visual polish sits on a flow that already makes sense. UX/UI from scratch starts at 700€. Website design starts at 500€. App design starts at 700€. A redesign starts at 300€. A design system starts at 500€.",
+      },
+      {
+        num: "02",
+        title: "Flows that finish",
+        text: "Every screen has a next step. Booking, a first trade, or the first open of an app. LaRose432 is a short path from the brand to a reservation, live at larose432.com. GrossGrowth keeps a finance tracker readable when the inputs are complex.",
+      },
+      {
+        num: "03",
+        title: "Designed for real use",
+        text: "Errors, loading, and the states a happy-path mockup skips. Gymini was designed through the flows people actually keep, from the first open. The approved screens are what ships, in React, Next.js, or Swift, not a Figma file handed to someone else.",
+      },
+    ],
   },
   {
     slug: "design-that-ships",
@@ -627,16 +732,16 @@ export const msmAcademyPage = {
     ],
     phones: [
       {
-        src: msmAsset("phone-home.jpg"),
+        src: msmAsset("phone-home.mp4"),
         alt: "Mobile home screen: MSM Study, language school in Dubai",
-        width: 387,
-        height: 846,
+        width: 1180,
+        height: 2156,
       },
       {
-        src: msmAsset("phone-ielts.jpg"),
+        src: msmAsset("phone-ielts.mp4"),
         alt: "Mobile screen: Preparation for IELTS",
-        width: 387,
-        height: 847,
+        width: 1180,
+        height: 2156,
       },
     ],
   },
@@ -710,7 +815,7 @@ export const footballAcademyPage = {
   intro: [
     "MSM Football Academy - **identity, print, and a desktop site for a Prague football programme.** I led lockups, brochures, Instagram, and the fcmsm.eu redesign.",
     "**Goal - one language from pitch to screen.** Shield, yellow kit, and type that still read as MSM, built for parents and players scanning programmes.",
-    "I designed the **brand lockups, football brochures, Instagram system, and the desktop website** - plus a walkthrough of how the site actually moves.",
+    "I designed the **brand lockups, football brochures, Instagram system, and the desktop website.**",
   ],
   hero: {
     photo: footballAsset("hero.jpg"),
@@ -725,22 +830,22 @@ export const footballAcademyPage = {
     ],
     images: [
       {
-        src: footballAsset("kit-training.jpg"),
-        alt: "Players in yellow MSM Football Academy kits during training",
-        width: 1920,
-        height: 912,
-      },
-      {
-        src: footballAsset("mark.jpg"),
+        src: footballAsset("lockup-color.png"),
         alt: "MSM Football Academy Prague shield",
-        width: 270,
-        height: 270,
+        width: 771,
+        height: 771,
       },
       {
-        src: footballAsset("kit-team.jpg"),
-        alt: "Academy players in yellow kits with MSM Sport lettering",
-        width: 1920,
-        height: 785,
+        src: footballAsset("kit-summer-camp.jpg"),
+        alt: "Summer camp poster with two MSM Football Academy players contesting the ball",
+        width: 819,
+        height: 1024,
+      },
+      {
+        src: footballAsset("lockup-white.png"),
+        alt: "White MSM Football Academy Prague shield",
+        width: 697,
+        height: 812,
       },
     ],
   },
@@ -752,57 +857,49 @@ export const footballAcademyPage = {
     ],
     screens: [
       {
-        src: footballAsset("desktop-home.jpg"),
+        src: "/videos/football-academy/desktop-home.mp4",
         alt: "fcmsm.eu homepage: MSM - AC Sparta Prague partnership",
         width: 1920,
-        height: 1200,
+        height: 1066,
       },
       {
-        src: footballAsset("desktop-one-year.jpg"),
+        src: "/videos/football-academy/desktop-one-year.mp4",
         alt: "One-year Football Academy + Foundation programme page",
         width: 1920,
-        height: 1200,
+        height: 1060,
       },
       {
-        src: footballAsset("desktop-half-year.jpg"),
+        src: "/videos/football-academy/desktop-half-year.mp4",
         alt: "Half-year Football Academy + Foundation programme page",
         width: 1920,
-        height: 1200,
+        height: 1060,
       },
     ],
-  },
-  video: {
-    title: "How the website works",
-    copy: [
-      "A walkthrough of the live desktop site - home into programme pages - so hierarchy and motion are visible without leaving the case.",
-    ],
-    src: "/videos/football-academy/site-demo.webm",
-    poster: footballAsset("video-poster.jpg"),
   },
   print: {
     title: "Brochures",
     copy: [
-      "Summer Football Academy brochure on a strict grid: cover, partners, reasons to join. Print specs aligned with the digital system.",
+      "Summer Football Academy brochure on a strict grid: programmes and fees, the foundation-course poster, and training with match play. Print specs aligned with the digital system.",
       "Football materials sit next to the wider MSM family in the room - same shield, same yellow, same type.",
     ],
     images: [
       {
-        src: footballAsset("brochure-cover.jpg"),
-        alt: "MSM Summer Football Academy brochure cover",
-        width: 1191,
-        height: 1684,
+        src: footballAsset("brochure-poster.jpg"),
+        alt: "MSM Football Academy and Foundation Course poster with players in yellow",
+        width: 2723,
+        height: 3851,
       },
       {
-        src: footballAsset("brochure-partners.jpg"),
-        alt: "Brochure spread with Nike, Sparta Prague, and academy partners",
-        width: 1191,
-        height: 1684,
+        src: footballAsset("brochure-fees.jpg"),
+        alt: "Brochure page with MSM Football Academy fees, one-year and half-year programmes, and summer camps",
+        width: 2723,
+        height: 3851,
       },
       {
-        src: footballAsset("brochure-reasons.jpg"),
-        alt: "Brochure spread: ten reasons to join MSM Football Academy",
-        width: 1191,
-        height: 1684,
+        src: footballAsset("brochure-training.jpg"),
+        alt: "Brochure page about football training, games, and a professional contract",
+        width: 2723,
+        height: 3851,
       },
       {
         src: footballAsset("brochure-table.jpg"),
@@ -820,10 +917,10 @@ export const footballAcademyPage = {
       "Feed, stories, and covers for **@msm_football_academy** - match results, camp, and kit. Same shield and type as print and web.",
     ],
     image: {
-      src: footballAsset("instagram/profile.jpg"),
-      alt: "Instagram profile msm_football_academy with feed of academy posts",
-      width: 1400,
-      height: 1782,
+      src: footballAsset("instagram/profile-feed.jpg"),
+      alt: "Instagram grid for msm_football_academy with match results and camp posts",
+      width: 472,
+      height: 970,
     },
   },
   process: {
@@ -855,9 +952,9 @@ export const efsyPage = {
     { num: "03", label: "Place", value: "Prague" },
   ],
   intro: [
-    "Efsy - **a Žižkov café by day and a cave-like bar after dark.** I led the logo, menus, posters, Instagram, the guest app, and graphics for events.",
+    "Efsy - **a Žižkov café by day and a cave-like bar after dark.** I worked from the existing brand book and its logo, then built menus, posters, Instagram, the guest app, and graphics for events.",
     "**Goal - one language for Fresh AM and Sexy PM.** Cups, menus, the feed, and a private night had to feel like the same place, not two brands sharing an address.",
-    "I designed the **wordmark system, printed and digital menus, posters, Instagram covers, the loyalty app, and event dressing.**",
+    "I used the **logo and brand book**, then designed **printed and digital menus, posters, Instagram covers, the loyalty app, and event dressing.**",
   ],
   hero: {
     photo: efsyAsset("hero.jpg"),
@@ -865,10 +962,10 @@ export const efsyPage = {
     lockup: efsyAsset("lockup-light.svg"),
   },
   brand: {
-    title: "Logo",
+    title: "Brand book",
     copy: [
-      "**A fluid wordmark** that still reads from a cup, a tee, and a 12-pixel favicon. Red on cream for day, light on dark for the cave.",
-      "I built the mark into a small system: labels, staff shirts, and a Pantone set that can move from matcha green to evening brown without looking like a new brand.",
+      "**The wordmark and brand book were already in place.** Red on cream for day, light on dark for the cave - rules I kept as I moved the mark onto cups, tees, and small screens.",
+      "I applied the brand book across touchpoints: labels, staff shirts, and a Pantone set that can move from matcha green to evening brown without looking like a new brand.",
     ],
     images: [
       {
@@ -916,15 +1013,15 @@ export const efsyPage = {
   posters: {
     title: "Posters",
     copy: [
-      "Event and product posters in the same cream, red, and night set as the menus. Type stays large enough for a story and a print on the door.",
-      "**Pilates Brunch, new pastry, cocktail grids** - one format so the wall and the feed do not drift.",
+      "Event and product posters for the feed and the door. Type stays large enough for a story and a print.",
+      "**Matcha Rave, the seasonal cocktail menu, and the cocktail grid** - one format so the wall and the feed do not drift.",
     ],
     images: [
       {
-        src: efsyAsset("poster-pilates.jpg"),
-        alt: "Pilates Brunch event poster for Efsy cafe, 23 August",
-        width: 620,
-        height: 630,
+        src: efsyAsset("poster-matcha-rave.jpg"),
+        alt: "Matcha Rave poster for Efsy and nastycrunch, 21 March at 15:00",
+        width: 1080,
+        height: 1350,
       },
       {
         src: efsyAsset("cocktails-grid.webp"),
@@ -933,10 +1030,10 @@ export const efsyPage = {
         height: 640,
       },
       {
-        src: efsyAsset("poster-cheesecake-clean.jpg"),
-        alt: "Instagram poster: New Pistachio Cheesecake",
-        width: 580,
-        height: 560,
+        src: efsyAsset("poster-cocktail-menu.jpg"),
+        alt: "Efsy seasonal cocktail menu poster",
+        width: 1179,
+        height: 1475,
       },
     ],
   },
@@ -950,8 +1047,8 @@ export const efsyPage = {
     image: {
       src: efsyAsset("instagram-profile.webp"),
       alt: "Instagram profile efsy_prague with highlight covers and feed",
-      width: 1200,
-      height: 1730,
+      width: 1400,
+      height: 2596,
     },
   },
   app: {
@@ -1077,69 +1174,293 @@ const grossGrowthAsset = (file: string) => `/images/projects/grossgrowth/${file}
 
 export const grossGrowthPage = {
   title: "GrossGrowth",
+  liveLabel: "view the app",
+  liveHref: "https://app.grossgrowth.xyz/",
   meta: [
     { num: "01", label: "Category", value: "App" },
     { num: "02", label: "Date", value: "2025" },
-    { num: "03", label: "Place", value: "Prague" },
+    { num: "03", label: "Platform", value: "Web, iOS, Android" },
   ],
   intro: [
-    "GrossGrowth - **a finance tracker I designed and built.** Income, expenses, accounts, and categories in one place - without a spreadsheet headache.",
-    "**Goal - complex inputs, without a complex interface.** Navigation stays obvious so the numbers stay readable. Trust lives in the chrome: quiet type, clear hierarchy, no dashboard theatre.",
-    "I led **the visual language, the product flow, and the build.** Tracking is the product people open. Analytics show where the money goes. AI advice is the next layer - not an excuse for a noisy first screen.",
+    "GrossGrowth started as a simple idea: **make personal finance feel calm and usable.**",
+    "The goal was a visual language that feels **fresh, intuitive, and trustworthy.** A clean, minimalist design, where every element is intentional. Managing money should feel simple and effortless, not overwhelming.",
   ],
   hero: {
-    photo: grossGrowthAsset("hero.jpg"),
-    photoAlt: "GrossGrowth finance tracker on a desk",
-    wordmark: "GrossGrowth",
+    photo: grossGrowthAsset("hero.png"),
+    photoAlt: "GrossGrowth on a phone, framed by two laptops",
   },
-  product: {
-    title: "Product",
+  crossPlatform: {
+    title: "Cross-platform design",
     copy: [
-      "Home has to answer **how am I doing** in one glance. Adding a payment should feel like a note, not a form. Accounts and categories stay out of the way until they are needed.",
-      "Three screens carry the habit: **the picture, the entry, the accounts.**",
+      "**One design system, three surfaces.** The same hierarchy on iOS, Android, and the web, so the product feels like one place no matter the screen.",
+      "Balance, income, and the last payments stay in the same order. A person who learned it on the phone does not have to learn it again at a desk.",
     ],
-    phones: [
+    phone: {
+      src: grossGrowthAsset("phone-float.png"),
+      alt: "A hand holding GrossGrowth, with balance, income, expenses, and recent transactions",
+      width: 1528,
+      height: 2779,
+    },
+    shots: [
       {
-        src: grossGrowthAsset("phone-home.jpg"),
-        file: "grossgrowth/phone-home.jpg",
-        alt: "GrossGrowth home screen with spending overview",
-        width: 780,
-        height: 1688,
+        src: grossGrowthAsset("device-desk.jpg"),
+        alt: "GrossGrowth dashboard on a desktop monitor",
+        width: 4096,
+        height: 3072,
       },
       {
-        src: grossGrowthAsset("phone-add.jpg"),
-        file: "grossgrowth/phone-add.jpg",
-        alt: "GrossGrowth add income or expense flow",
-        width: 780,
-        height: 1688,
+        src: grossGrowthAsset("device-tablet.png"),
+        alt: "GrossGrowth transactions on a tablet",
+        width: 2460,
+        height: 1620,
       },
       {
-        src: grossGrowthAsset("phone-accounts.jpg"),
-        file: "grossgrowth/phone-accounts.jpg",
-        alt: "GrossGrowth accounts and categories",
-        width: 780,
-        height: 1688,
+        src: grossGrowthAsset("device-hand.png"),
+        alt: "GrossGrowth spending chart on a phone",
+        width: 3723,
+        height: 1215,
       },
     ],
   },
-  analytics: {
-    title: "Analytics",
-    browserLabel: "GrossGrowth",
+  language: {
+    title: "A language for the numbers",
     copy: [
-      "**Built-in analytics, without a lab coat.** Trends, categories, and the picture of a month - readable on the first open.",
-      "The data is dense. The screen is not. Hierarchy does the work so a founder or a household can finish the thought.",
+      "Home has to answer **how am I doing** before the person scrolls. Current balance, income, expenses, then the last few payments.",
+      "Analytics is the same language, opened up: net worth over time, the categories that take the most, and a radar of the whole picture. Dense data. A quiet screen.",
     ],
-    image: {
-      src: grossGrowthAsset("dashboard.jpg"),
-      file: "grossgrowth/dashboard.jpg",
-      alt: "GrossGrowth analytics dashboard",
-      width: 1600,
-      height: 1000,
+    monitor: {
+      src: grossGrowthAsset("monitor.png"),
+      alt: "GrossGrowth dashboard on a desktop display",
+      width: 3558,
+      height: 3120,
     },
   },
-  process: {
-    title: "Process",
-    body: "Designed as a brand and a product together: mark, type, and the screens people actually tap. Layout, empty states, and the data-heavy bits land in the same build. What you approve in the flow is what ships.",
+  animation: {
+    title: "Animation",
+    copy: [
+      "Motion serves the person using it. **Smooth transitions reduce friction.** Micro-interactions give a little tactile confidence, and the movement points at the next step.",
+      "The result is finance management that feels like the product is leading you forward.",
+    ],
+    clips: [
+      {
+        src: "/videos/grossgrowth/motion-balance.mp4",
+        alt: "Balance, income, and expenses responding to a cursor",
+        label: "Balance, income, expenses",
+      },
+      {
+        src: "/videos/grossgrowth/motion-chart.mp4",
+        alt: "Net worth chart switching between month, quarter, and year",
+        label: "Net worth over time",
+      },
+      {
+        src: "/videos/grossgrowth/motion-add.mp4",
+        alt: "Adding a new payment from the recent transactions list",
+        label: "Adding a payment",
+      },
+    ],
+  },
+  colors: {
+    title: "Colors",
+    copy: [
+      "Themes change the mood without changing the product's logic.",
+      "**Default** stays neutral and clear for everyday use. **Swamp** is soft greens, less glare, calm focus. **Neon** uses purple and neon pink to highlight actions. **Halloween** is warm oranges and dark tones for the evening. **Rustic** is natural neutrals and honey browns for long sessions.",
+      "Contrast and states stay consistent across every mode.",
+    ],
+    themes: [
+      {
+        src: grossGrowthAsset("theme-swamp.png"),
+        alt: "GrossGrowth in the Swamp theme, soft greens",
+        label: "Swamp",
+        width: 1644,
+        height: 1904,
+      },
+      {
+        src: grossGrowthAsset("theme-neon.png"),
+        alt: "GrossGrowth in the Neon theme, purple and pink",
+        label: "Neon",
+        width: 1644,
+        height: 1904,
+      },
+      {
+        src: grossGrowthAsset("theme-halloween.png"),
+        alt: "GrossGrowth in the Halloween theme, warm oranges",
+        label: "Halloween",
+        width: 1644,
+        height: 1904,
+      },
+      {
+        src: grossGrowthAsset("theme-rustic.png"),
+        alt: "GrossGrowth in the Rustic theme, honey browns",
+        label: "Rustic",
+        width: 1644,
+        height: 1904,
+      },
+    ],
+  },
+  close: {
+    title: "Better focus",
+    copy: [
+      "Along the way, every decision - layout, color, motion, AI - followed one rule: **reduce friction, reveal meaning.**",
+      "The interface stays consistent across themes, scales with real data, and gives just enough insight to act without hesitation. It is not about more features. **It is about better focus.** If it helps one person feel in control of their money every day, the design did its job.",
+    ],
+  },
+};
+
+export const amberAsset = (file: string) => `/images/projects/amber/${file}`;
+
+export const amberPage = {
+  title: "Amber",
+  liveLabel: "view the app",
+  liveHref: "https://amber-phi-eight.vercel.app/",
+  meta: [
+    { num: "01", label: "Category", value: "App" },
+    { num: "02", label: "Date", value: "2026" },
+    { num: "03", label: "Platform", value: "Web, PWA, Mobile" },
+  ],
+  intro: [
+    "An event agency needed one place to run show day: **no scattered chat threads, no 'where are you?' calls.** Organizers had to see who was on site, who was still in transit, what each person was supposed to do next, and where to walk—all while the schedule kept moving.",
+    "Amber was designed and built end-to-end as **a real-time coordination app for event crews.** On the surface, it feels quiet and immediate. Underneath, it runs live Firestore sync, Mapbox GPS tracking, role-based permissions, and two distinct interfaces tailored to a producer's laptop and a stagehand's phone.",
+  ],
+  hero: {
+    photo: amberAsset("hero-v2.png"),
+    photoAlt: "Amber desktop live board paired with a mobile crew view inside an iPhone 16 Pro frame",
+  },
+  crossPlatform: {
+    title: "Two surfaces, one rhythm",
+    copy: [
+      "**Not a stretched mobile layout.** At 1024px and up, Amber switches to a dedicated desktop workspace built around a persistent sidebar, a live command board, a docked member card, and a three-column schedule editor. The producer sees the entire room without opening five tabs.",
+      "On phones, it drops into **a thumb-first PWA** designed for one-handed use on a loud floor. Navigation lives inside safe-area bounds, secondary flows slide up in **Vaul spring sheets** that scale the background softly, and the same event state stays synchronized across both surfaces via Zustand and Firestore.",
+    ],
+    phone: {
+      src: amberAsset("phone-float-v2.png"),
+      alt: "Amber mobile live board framed inside an iPhone 16 Pro showing the live clock, crew status, and Mapbox venue map",
+      width: 960,
+      height: 1920,
+    },
+    shots: [
+      {
+        src: amberAsset("device-hub-v2.png"),
+        alt: "Amber desktop events hub showing live and upcoming event cards",
+        width: 1920,
+        height: 1440,
+      },
+      {
+        src: amberAsset("device-schedule-v2.png"),
+        alt: "Amber desktop crew schedule grid with color-coded blocks and live NOW marker",
+        width: 1920,
+        height: 1440,
+      },
+    ],
+  },
+  mobileGallery: {
+    title: "Built for one-handed venue work",
+    copy: [
+      "Every operational flow lives inside thumb-reach on the phone—**no desktop-only menus, no tiny tap targets.** Crews can check everyone's status, flip their own readiness in one tap, share live GPS, or pull up the QR invite code straight from the venue floor.",
+      "Secondary workflows open in **Vaul spring sheets** that keep context visible behind them, covering onboarding, role permissions, event creation, archive retention, and notification preferences across all **10+ mobile screens.**",
+    ],
+    rows: [
+      {
+        src: amberAsset("mobile-grid-1.png"),
+        alt: "Three iPhone 16 Pro screens showing Amber crew list with status filters, status picker sheet, and QR invite sheet with permissions",
+        label: "Crew roster & filters · Status picker · QR invite & role permissions",
+        width: 2880,
+        height: 1180,
+      },
+      {
+        src: amberAsset("mobile-grid-2.png"),
+        alt: "Three iPhone 16 Pro screens showing Amber live event board, create event flow, and settings sheet with archive",
+        label: "Live event board · Event creation flow · Settings & archive",
+        width: 2880,
+        height: 1180,
+      },
+    ],
+  },
+  language: {
+    title: "A language built for show day",
+    copy: [
+      "Visual weight is reserved for decisions. **Frosted glass panels** (40px blur, 180% saturation, hairline inner highlights) separate chrome from backdrop without heavy boxes, letting **ember #ff6b00** stand out solely for primary actions, live routes, and active schedule markers.",
+      "Crew readiness reads at a glance through **four semantic statuses**—On site (green), In transit (blue), Ready (yellow), and Gathering (purple)—paired with live phase dots for active and upcoming events. Every clock, time chip, travel duration, distance, and invite slot uses **tabular numerals** so shifting numbers never jitter on screen.",
+    ],
+    monitor: {
+      src: amberAsset("monitor-v2.png"),
+      alt: "Amber desktop live board command center displayed on a studio monitor",
+      width: 2880,
+      height: 2080,
+    },
+  },
+  workflows: {
+    title: "Live ops, scheduling, and fast onboarding",
+    copy: [
+      "On the **live board**, a Mapbox GL map anchors the venue pin, draws driving routes via the Directions API, and streams continuous GPS updates into Firestore when crew members opt in to share location. Selecting anyone on the map or team grid opens their active task, progress bar, quick call/SMS links, and personal day plan. **Expiring editing locks** (renewed automatically every two minutes) flag when another organizer is editing the event so changes never collide.",
+      "The **schedule builder** runs in two modes: a drag-and-drop list editor powered by Framer Motion where preset locations drop straight from a categorized library into editable **travel gaps** between blocks, and a team-wide timeline grid with a moving **NOW** line. **Onboarding** skips accounts-first friction with shareable links, generated **QR codes**, a built-in camera scanner (jsQR), and **six-character invite codes** with paste extraction. Once a member joins, owners assign **six granular permission flags**—team, schedule, event details, files, locations, and invites—keeping everyone scoped to their job.",
+    ],
+    items: [
+      {
+        src: amberAsset("flow-live-v2.png"),
+        alt: "Amber live board with Mapbox venue map, crew pins, and status filters",
+        label: "Live board with Mapbox route and crew status",
+        width: 1440,
+        height: 1000,
+      },
+      {
+        src: amberAsset("flow-schedule-v2.png"),
+        alt: "Amber drag-and-drop schedule editor with preset locations and travel gaps",
+        label: "Drag-and-drop schedule and travel gaps",
+        width: 1440,
+        height: 1000,
+      },
+      {
+        src: amberAsset("flow-invite-v2.png"),
+        alt: "Amber crew invite modal with QR code, 6-character code, and permissions",
+        label: "QR code, 6-char invite, and role permissions",
+        width: 1440,
+        height: 1000,
+      },
+    ],
+  },
+  themes: {
+    title: "Dark and light, built for any venue",
+    copy: [
+      "Event crews move between bright outdoor setups and dark backstage rooms. A semantic CSS token layer switches every glass surface, hairline border, elevation shadow, and hero gradient between **Dark** and **Light** modes—with a **System** option that follows the device automatically and updates the browser theme-color meta tag in step.",
+      "**Dark** reduces glare in control booths and night load-outs. **Light** holds sharp legibility in daylight checks. Across both themes and both platforms, the #ff6b00 focal accent, semantic status pills, and hero scrims keep contrast intact so urgent cues always read the same way.",
+    ],
+    themes: [
+      {
+        src: amberAsset("theme-desktop-dark-v2.png"),
+        alt: "Amber desktop live board in Dark mode",
+        label: "Desktop Dark",
+        width: 1200,
+        height: 1400,
+      },
+      {
+        src: amberAsset("theme-desktop-light-v2.png"),
+        alt: "Amber desktop live board in Light mode",
+        label: "Desktop Light",
+        width: 1200,
+        height: 1400,
+      },
+      {
+        src: amberAsset("theme-mobile-dark-v2.png"),
+        alt: "Amber mobile home screen in Dark mode inside an iPhone 16 Pro frame",
+        label: "Mobile Dark",
+        width: 1200,
+        height: 1400,
+      },
+      {
+        src: amberAsset("theme-mobile-light-v2.png"),
+        alt: "Amber mobile home screen in Light mode inside an iPhone 16 Pro frame",
+        label: "Mobile Light",
+        width: 1200,
+        height: 1400,
+      },
+    ],
+  },
+  close: {
+    title: "Designed and shipped as one piece",
+    copy: [
+      "Amber was built from first wireframe to deployed production code in **Next.js 15, React 19, TypeScript, Tailwind CSS 4, Framer Motion, Vaul, Zustand, Zod, Mapbox GL, and Firebase**—handling Auth, real-time Firestore listeners, activity notifications, PDF program attachments, and an automatic 7-day archive sweep without a handoff gap.",
+      "Every decision followed the same test: **can someone read this in two seconds while walking across a venue?** When design and engineering share one author, motion, safe areas, empty states, and concurrency locks ship as part of the product—not as afterthoughts.",
+    ],
   },
 };
 
@@ -1158,6 +1479,243 @@ export const footerContact = {
     { label: "Linkedin", href: "https://www.linkedin.com/in/filatov-vadim/" },
     { label: "GitHub", href: "https://github.com/Thereal-Vadim" },
   ],
+};
+
+export const koptsevPage = {
+  title: "Koptsev",
+  liveLabel: "view the site",
+  liveHref: "https://allen-website-522670376091.us-west1.run.app/",
+  meta: [
+    { num: "01", label: "Category", value: "Website" },
+    { num: "02", label: "Place", value: "Prague" },
+    { num: "03", label: "Client", value: "Alen Koptsev" },
+  ],
+  intro: [
+    "Koptsev - **a studio site for a video producer who grades his own work.** Alen is a perfectionist. Layout, type, motion, and the smallest spacing had to survive his eye.",
+    "**Goal - make the reel the first meeting.** A client should feel the picture before they read a price, and still find a way to write.",
+    "I designed and built the site as one piece: a film-slate open, a full-frame hero, and a work list whose preview follows the cursor.",
+  ],
+  hero: {
+    wordmark: "KOPTSEV",
+  },
+  homepage: {
+    title: "Homepage",
+    copy: [
+      "The first frame is a film, not a banner. **VIDEO PRODUCER** sits on the moving picture. The name stays small, top left. The nav stays top right.",
+      "Let's collaborate is the only button, and it sits inside the last letter of the title. The picture does the talking. The ask is one line.",
+    ],
+    note: "Desktop homepage. A landscape film fills the screen, mountains and fog. ALLEN KOPTSEV top left. VIDEO PRODUCER in huge type along the bottom. A pill, LET'S COLLABORATE, cuts into the last letter. Nav top right: Work, Services / Prices, About, Contact.",
+  },
+  slate: {
+    title: "Clapperboard",
+    copy: [
+      "The load is a slate, not a spinner. Sticks, a roll number, production, design, date, sound. **A001. CAM: ARRI ALEXA 35. LUT: KODAK 2383.**",
+      "The board snaps as the reel is ready. A visitor is already on set before the first frame of the site.",
+    ],
+    note: "Full-screen film slate on black. The clapper sticks are up. Labels: STUDIO, SCENE, TAKE 1, ROLL A001. Below: PROD. ALLEN KOPTSEV, DESIGN VADIM FILATOV, DATE, SOUND SYNC. Small type along the bottom: CAM: ARRI ALEXA 35 and LUT: KODAK 2383.",
+  },
+  work: {
+    title: "Selected works",
+    copy: [
+      "The work page is a list of titles over the same moving picture. **GARAGE** is a commercial. **ALLEN_KINO** is an advertisement, marked multi-cam.",
+      "Hover a title and a frame follows the cursor: still, then the loop. The other titles fall back and blur, so only one job is in focus. That is how a producer shows a reel without building a player.",
+    ],
+    note: "Selected works over the dark hero. SELECTED WORKS, then a hairline, then GARAGE with COMMERCIAL on the right, then ALLEN_KINO with a MULTI-CAM tag and ADVERTISEMENT. A small floating frame near the cursor plays that project's picture.",
+  },
+  result: {
+    title: "What the site returned",
+    copy: [
+      "Client inquiries went up **45%**. Studio visibility online went up **50%**.",
+      "Alen stayed in every detail, and the revisions held. The site matches the standard he already keeps in the grade.",
+    ],
+    quote:
+      "I am a perfectionist, and building a website means controlling every stage - layout, typography, motion, copy, the smallest spacing decisions. Vadim never pushed back against that; he matched my pace and answered every request with the same attention to detail I expect from myself.",
+    quoteName: "Alen Koptsev",
+    quoteRole: "Founder, Koptsev Video Producing",
+  },
+};
+
+export const laRosePage = {
+  title: "LaRose432",
+  liveLabel: "view the site",
+  liveHref: "https://larose432.com/",
+  meta: [
+    { num: "01", label: "Category", value: "Website" },
+    { num: "02", label: "Place", value: "Barcelona" },
+    { num: "03", label: "Client", value: "Artsiom Bazuyeu" },
+  ],
+  intro: [
+    "LaRose432 - **a lounge site for a mixology and shisha bar on Avinguda Diagonal.** Artsiom needed the room to read online the way it feels in person: precise, botanical, and easy to book.",
+    "**Goal - a short path from the brand to a reservation.** The menu had to be something a guest explores, not a PDF they download and forget.",
+    "I designed and built **larose432.com** in three languages: the homepage, a botanical flavor map, and a menu where the drinks travel on an arc.",
+  ],
+  hero: {
+    photo: "/images/projects/larose432/hero.png",
+    photoAlt:
+      "Line-drawn roses on cream. LA ROSE in dark green, 432 in bronze.",
+    width: 2548,
+    height: 864,
+  },
+  homepage: {
+    title: "Homepage",
+    copy: [
+      "The open is a wordmark between drawn roses. **LA ROSE** in green, **432** in bronze, and one line: refined mixology meeting an elevated lounge.",
+      "The nav stays out of the way: menu, contact, and a language switch for English, Spanish, and Russian. The address is the name. Diagonal 432 does not need a second explanation.",
+    ],
+    note: "Desktop homepage of larose432.com. Cream field. LA ROSE in dark green, 432 in bronze, the English line underneath. Line-drawn roses enter from both edges. Top right: MENU, CONTACT, and en / es / ru.",
+    video: {
+      src: "/videos/larose432/homepage-recording.mp4",
+      poster: "/images/projects/larose432/homepage-poster.jpg",
+      width: 1920,
+      height: 1040,
+      alt: "Homepage of larose432.com. LA ROSE and 432 between line-drawn roses, with MENU, CONTACT, and the language switch.",
+    },
+  },
+  map: {
+    title: "Botanical map",
+    copy: [
+      "The menu does not start as a list. It starts as a plant. **Twelve flavors sit on the roses**: citrus, sour, strong, spicy, sweet, fruit, floral, herbal, berry, exotic, bitter, coffee.",
+      "A guest picks a taste before they pick a glass. That is the collection, and it is the same drawing language as the homepage, so the bar and the site stay one place.",
+    ],
+    note: "Botanical Map. A bouquet of line-drawn roses on cream. Flavor names sit on the blooms: CITRUS, SOUR, STRONG, SPICY, SWEET, FRUIT, FLORAL, HERBAL, BERRY, EXOTIC, BITTER, COFFEE. Title above: Botanical Map, EXPLORE THE COLLECTION.",
+    image: {
+      src: "/images/projects/larose432/botanical-map.png",
+      width: 3366,
+      height: 1822,
+      alt: "Botanical Map on larose432.com. Twelve flavor names sit on line-drawn roses: citrus, sour, strong, spicy, sweet, fruit, floral, herbal, berry, exotic, bitter, coffee.",
+    },
+  },
+  menu: {
+    title: "Menu on an arc",
+    copy: [
+      "On the menu page the drinks are glass cards on a circle. **Scroll, and the arc turns.** The card in front grows and sharpens. The ones leaving fade and tilt back. A large rose turns slowly behind them.",
+      "Each card carries the drink, its flavor line, the build, and strength as drops. Alko, non-alko, and shisha share one pill, so the room changes without a new page. The same menu exists in English, Spanish, and Russian.",
+    ],
+    note: "Menú Botánico, mid-scroll. A huge pale rose on the left. A glass card in front, for example Bombino, with a coupe drawing, the flavor line, the ingredients, and bronze drops for strength. Above the card: ALKO, NONALKO, SHISHA. A small SCROLL cue under the title.",
+    image: {
+      src: "/images/projects/larose432/menu.png",
+      width: 2932,
+      height: 1552,
+      alt: "Menú Botánico on larose432.com. A pale rose behind a glass card for Bombino, with ALKO, NONALKO, and SHISHA above it.",
+    },
+  },
+  result: {
+    title: "What the site returned",
+    copy: [
+      "The path from the brand to a table got shorter. Reservation inquiries went up **40%**. Brand recognition online went up **35%**.",
+      "Artsiom could hand over the brief and trust the decisions. The layouts came back the same day, and the lounge online finally matched the one on Diagonal.",
+    ],
+    quote:
+      "Working with Vadim was genuinely easy from the first conversation. I could trust his design vision immediately - he explained every decision clearly and never pushed aesthetics over purpose. The final result felt exactly like what I had in mind, only sharper.",
+    quoteName: "Artsiom Bazuyeu",
+    quoteRole: "Founder, LaRose432",
+  },
+};
+
+export const beliKovaPage = {
+  title: "Beli.Kova",
+  liveLabel: "view the site",
+  liveHref: "https://belikova.site/",
+  meta: [
+    { num: "01", label: "Category", value: "Website" },
+    { num: "02", label: "Date", value: "2025" },
+    { num: "03", label: "Client", value: "Diana Belikova" },
+  ],
+  intro: [
+    "Beli.Kova - **a fashion and editorial photography site for Diana Belikova.** She came with a rough idea and almost no time to sit in the process. The site had to take the meeting for her.",
+    "**Goal - make the portfolio the pitch.** A client should see the work, the standard, and how a shoot runs, without a PDF and without a call that starts from zero.",
+    "I designed and built **belikova.site**: the homepage, a camera preloader, a 3D gallery, and project pages that read like a job, not a template.",
+  ],
+  hero: {
+    wordmark: "beli.kova",
+    photo: "/images/projects/beli-kova/preloader.jpg",
+    photoAlt:
+      "Camera preloader on belikova.site. A blurred editorial frame behind a viewfinder, with REC, a buffer readout, and the exposure line.",
+    width: 2940,
+    height: 1562,
+  },
+  homepage: {
+    title: "Homepage",
+    copy: [
+      "The first screen is the practice in one line: **Fashion & editorial photography**, and a portrait at full height. Explore portfolio is the only move.",
+      "Frame lines, a quiet credit, Instagram. Nothing else competes with the picture.",
+    ],
+    note: "Desktop homepage of belikova.site. Left: PHILOSOPHY, the headline FASHION & EDITORIAL PHOTOGRAPHY, EXPLORE PORTFOLIO. Right: a full-height editorial portrait. MENU at the top right, INSTAGRAM along the bottom, thin frame lines around the page.",
+    image: {
+      src: "/images/projects/belikova.webp",
+      width: 2092,
+      height: 1588,
+      alt: "Homepage of belikova.site. FASHION & EDITORIAL PHOTOGRAPHY beside a full-height editorial portrait, with MENU, EXPLORE PORTFOLIO, and INSTAGRAM.",
+    },
+  },
+  preloader: {
+    title: "Camera preloader",
+    copy: [
+      "The wait is a camera, not a spinner. A viewfinder sits on a frame that is still out of focus. As the gallery loads, **focus pulls through.**",
+      "REC is on. The readout is a real exposure: **1/125, F2.8, ISO 400.** A shutter sound closes it when the site is ready. The first thing a visitor feels is that they are already on a shoot.",
+    ],
+    note: "Full-screen camera preloader. Dark glass, a photograph behind a viewfinder with corner marks and a crosshair, soft and then sharp. Red REC, a buffer percentage, PROCESSING. Along the bottom: M, 1/125, F2.8, ISO 400, and an exposure meter.",
+    video: {
+      src: "/videos/beli-kova/preloader.mp4",
+      poster: "/images/projects/beli-kova/preloader-poster.jpg",
+      width: 1920,
+      height: 1016,
+      alt: "Camera preloader on belikova.site. A viewfinder over a soft frame, with REC, a buffer percentage, and the exposure line.",
+    },
+  },
+  gallery: {
+    title: "A gallery you can walk",
+    copy: [
+      "Each project is a print in Three.js, not a card in a grid. A shader bends the plane into an arc: **the edges fall back**, so the photograph has the depth of a print on a wall. Scroll, and the next print curves in. The room color follows the project. The index stays editorial: PR.01 / 02, then the title.",
+      "Opening a project keeps that print and adds the job: project type, involvement, date, tools. Further down, the same curve runs through the series, one frame at a time. A fashion client is hiring an eye. The site lets them stand in front of the work.",
+    ],
+    shots: [
+      {
+        label: "belikova.site",
+        note: "Gallery index. One project centered. The photograph is a curved plane, edges receding into the wall. Left: PR.01 / 02 and the project title. The background is that project's color.",
+        video: {
+          src: "/videos/beli-kova/gallery-index.mp4",
+          poster: "/images/projects/beli-kova/gallery-index-poster.jpg",
+          width: 1920,
+          height: 1016,
+          alt: "Gallery index on belikova.site. A curved portrait of Alina Valeeva on a pink wall, with PR.02 at the left.",
+        },
+      },
+      {
+        label: "belikova.site",
+        note: "A project opened. The same print, larger. Right column: PROJECT TYPE, INVOLVEMENT, DATE CREATED, TOOLS, and a client number.",
+        video: {
+          src: "/videos/beli-kova/gallery-project.mp4",
+          poster: "/images/projects/beli-kova/gallery-project-poster.jpg",
+          width: 1920,
+          height: 1016,
+          alt: "Opened project on belikova.site. Alina Valeeva, PR.01 / 02, with project type, involvement, date, and tools in the right column.",
+        },
+      },
+      {
+        label: "belikova.site",
+        note: "The series. Several photographs in one scroll. Each plane bends as it enters and leaves the center of the screen. Small labels, IMG.01 / 0N, sit beside the prints.",
+        video: {
+          src: "/videos/beli-kova/gallery-series-scroll.mp4",
+          poster: "/images/projects/beli-kova/gallery-series-poster.jpg",
+          width: 1920,
+          height: 1016,
+          alt: "Series on belikova.site. Curved prints move through one scroll, bending as each photograph enters and leaves the center.",
+        },
+      },
+    ],
+  },
+  result: {
+    title: "What the site returned",
+    copy: [
+      "The conversion is a booked job, not a click. The site brought **10+ commercial shoots** and put **one medium business on retainer.**",
+      "Diana stayed out of the day to day. The work came back sharper than the brief, and the site has been doing the follow-up since.",
+    ],
+    quote:
+      "I came to Vadim with a rough idea and very little time to be involved day to day. What I got back exceeded every expectation. The site looked more polished than I imagined, the whole process was smooth, and I barely had to lift a finger.",
+    quoteName: "Diana Belikova",
+    quoteRole: "Founder, Beli.Kova Photography",
+  },
 };
 
 export const footerLinks = [

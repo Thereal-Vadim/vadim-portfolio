@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { forwardRef } from "react";
 
-export const PORTRAIT_SRC = "/images/vadim-portrait.png";
+export const PORTRAIT_SRC = "/images/vadim-portrait.jpg";
 
 type PortraitMorphProps = {
   priority?: boolean;

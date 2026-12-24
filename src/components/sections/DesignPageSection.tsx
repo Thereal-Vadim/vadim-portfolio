@@ -2,6 +2,7 @@
 
 import { designPage, pricingNote } from "@/data/content";
 import { AnimatedTitle } from "@/components/ui/AnimatedTitle";
+import { ServiceFaq } from "@/components/sections/ServiceFaq";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 
 function isExternalHref(href: string) {
@@ -92,6 +93,8 @@ export function DesignPageSection() {
               ))}
             </div>
           </div>
+
+          <ServiceFaq items={designPage.faq} />
 
           <div className="pricing-note service-page-pricing">
             <div>

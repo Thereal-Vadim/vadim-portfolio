@@ -56,6 +56,7 @@ export function NotablePreviewList({
     target: EventTarget & { getBoundingClientRect: () => DOMRect },
     event?: React.MouseEvent,
   ) => {
+    if (!followCursor) return;
     setActiveIndex(index);
     setCursor(event ? { x: event.clientX, y: event.clientY } : pointerFromTarget(target));
   };
@@ -89,8 +90,6 @@ export function NotablePreviewList({
         onMouseLeave={handleLeave}
         onMouseMove={handlePointerMove}
       >
-        {!followCursor ? previewCard : null}
-
         <div className={`notable-side${variant === "inline" ? " notable-side--inline" : ""}`}>
           {notableLabel ? <p className="notable-side__label">{notableLabel}</p> : null}
           <ul

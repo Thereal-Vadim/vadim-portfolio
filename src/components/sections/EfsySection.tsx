@@ -176,7 +176,7 @@ export function EfsySection() {
                   ))}
                 </div>
               </div>
-              <div className="work-page-gallery work-page-gallery--three">
+              <div className="work-page-gallery work-page-gallery--three work-page-gallery--full">
                 {page.posters.images.map((image) => (
                   <figure key={image.src} className="work-page-frame">
                     <Image

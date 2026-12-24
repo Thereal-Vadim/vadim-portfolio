@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { footballAcademyPage } from "@/data/content";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -17,12 +19,32 @@ function RichText({ value }: { value: string }) {
 function BrowserFrame({
   children,
   label,
+  playOnHover = false,
 }: {
   children: React.ReactNode;
   label: string;
+  playOnHover?: boolean;
 }) {
+  const setPlaying = (frame: HTMLElement, playing: boolean) => {
+    frame.querySelectorAll("video").forEach((video) => {
+      if (playing) {
+        void video.play();
+      } else {
+        video.pause();
+      }
+    });
+  };
+
   return (
-    <figure className="fa-browser">
+    <figure
+      className="fa-browser"
+      onMouseEnter={
+        playOnHover ? (event) => setPlaying(event.currentTarget, true) : undefined
+      }
+      onMouseLeave={
+        playOnHover ? (event) => setPlaying(event.currentTarget, false) : undefined
+      }
+    >
       <div className="fa-browser-bar" aria-hidden="true">
         <span className="fa-browser-dot" />
         <span className="fa-browser-dot" />
@@ -109,11 +131,11 @@ export function FootballAcademySection() {
                   ))}
                 </div>
               </div>
-              <div className="work-page-gallery work-page-gallery--three">
-                {page.brand.images.map((image, index) => (
+              <div className="work-page-gallery work-page-gallery--three fa-brand-gallery">
+                {page.brand.images.map((image) => (
                   <figure
                     key={image.src}
-                    className={`work-page-frame${index === 1 ? " work-page-frame--contain" : ""}`}
+                    className={`work-page-frame${image.src.includes("kit-summer-camp") ? " fa-brand-poster" : ""}${image.src.includes("lockup-color") || image.src.includes("lockup-white") ? " work-page-frame--contain" : ""}${image.src.includes("lockup-color") ? " fa-brand-shield" : ""}${image.src.includes("lockup-white") ? " fa-brand-asphalt" : ""}`}
                   >
                     <Image
                       src={image.src}
@@ -139,56 +161,52 @@ export function FootballAcademySection() {
                   ))}
                 </div>
               </div>
-              <BrowserFrame label="fcmsm.eu">
-                <Image
+              <BrowserFrame label="fcmsm.eu" playOnHover>
+                <video
+                  className="work-page-image"
                   src={page.website.screens[0].src}
-                  alt={page.website.screens[0].alt}
                   width={page.website.screens[0].width}
                   height={page.website.screens[0].height}
-                  className="work-page-image"
-                  sizes="(min-width: 768px) 70vw, 90vw"
-                />
-              </BrowserFrame>
-              <div className="fa-desktop-row">
-                {page.website.screens.slice(1).map((screen) => (
-                  <BrowserFrame key={screen.src} label="fcmsm.eu">
-                    <Image
-                      src={screen.src}
-                      alt={screen.alt}
-                      width={screen.width}
-                      height={screen.height}
-                      className="work-page-image"
-                      sizes="(min-width: 768px) 35vw, 90vw"
-                    />
-                  </BrowserFrame>
-                ))}
-              </div>
-            </section>
-
-            <section className="work-page-block">
-              <div className="work-page-split">
-                <h2 className="heading-h5">{page.video.title}</h2>
-                <div className="work-page-copy">
-                  {page.video.copy.map((paragraph) => (
-                    <p key={paragraph}>
-                      <RichText value={paragraph} />
-                    </p>
-                  ))}
-                </div>
-              </div>
-              <div className="fa-video">
-                <video
-                  controls
+                  muted
+                  loop
                   playsInline
                   preload="metadata"
-                  poster={page.video.poster}
-                  width={1600}
-                  height={1000}
-                  aria-label="Walkthrough of the MSM Football Academy website"
-                >
-                  <source src={page.video.src} type="video/webm" />
-                  Your browser does not support the video tag.
-                </video>
+                  poster="/images/projects/football-academy/desktop-home.jpg"
+                  aria-label={page.website.screens[0].alt}
+                />
+              </BrowserFrame>
+              <div className="fa-desktop-row fa-desktop-row--fit">
+                {page.website.screens.slice(1).map((screen) => (
+                  <BrowserFrame key={screen.src} label="fcmsm.eu" playOnHover>
+                    {screen.src.endsWith(".mp4") ? (
+                      <video
+                        className="work-page-image"
+                        src={screen.src}
+                        width={screen.width}
+                        height={screen.height}
+                        muted
+                        loop
+                        playsInline
+                        preload="metadata"
+                        poster={
+                          screen.src.includes("half-year")
+                            ? "/images/projects/football-academy/desktop-half-year.jpg"
+                            : "/images/projects/football-academy/desktop-one-year.jpg"
+                        }
+                        aria-label={screen.alt}
+                      />
+                    ) : (
+                      <Image
+                        src={screen.src}
+                        alt={screen.alt}
+                        width={screen.width}
+                        height={screen.height}
+                        className="work-page-image"
+                        sizes="(min-width: 768px) 35vw, 90vw"
+                      />
+                    )}
+                  </BrowserFrame>
+                ))}
               </div>
             </section>
 
@@ -236,14 +254,14 @@ export function FootballAcademySection() {
                     </ButtonLink>
                   </div>
                 </div>
-                <figure className="work-page-frame fa-ig-frame">
+                <figure className="work-page-frame fa-ig-frame fa-ig-frame--compact">
                   <Image
                     src={page.instagram.image.src}
                     alt={page.instagram.image.alt}
                     width={page.instagram.image.width}
                     height={page.instagram.image.height}
                     className="work-page-image"
-                    sizes="(min-width: 768px) 40vw, 90vw"
+                    sizes="(min-width: 768px) 20vw, 70vw"
                   />
                 </figure>
               </div>
@@ -265,9 +283,9 @@ export function FootballAcademySection() {
                 <Image
                   src={page.recommendation.photo}
                   alt={page.recommendation.name}
-                  width={512}
-                  height={512}
-                  className="work-page-portrait-image fa-portrait-monogram"
+                  width={800}
+                  height={800}
+                  className="work-page-portrait-image"
                 />
               </figure>
               <div>

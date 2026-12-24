@@ -53,7 +53,10 @@ export async function getHandLandmarker() {
 
 async function createHandLandmarker() {
   const vision = (await import(
-    /* webpackIgnore: true */ /* turbopackIgnore: true */ "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.0.1/vision_bundle.mjs"
+    /* webpackIgnore: true */
+    /* turbopackIgnore: true */
+    // @ts-expect-error MediaPipe ships from a CDN URL and has no local type declarations.
+    "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.0.1/vision_bundle.mjs"
   )) as VisionModule;
   const fileset = await vision.FilesetResolver.forVisionTasks(WASM_URL);
   const options = {

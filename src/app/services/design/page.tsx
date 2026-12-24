@@ -1,7 +1,8 @@
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DesignPageSection } from "@/components/sections/DesignPageSection";
-import { breadcrumbJsonLd, pageMetadata } from "@/lib/site";
+import { designPage } from "@/data/content";
+import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "UI/UX Design",
@@ -19,6 +20,7 @@ export default function DesignPage() {
           { name: "UI/UX Design", path: "/services/design" },
         ])}
       />
+      <JsonLd data={faqJsonLd(designPage.faq)} />
       <DesignPageSection />
       <Footer />
     </>

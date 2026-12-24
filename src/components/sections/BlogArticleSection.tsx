@@ -20,9 +20,14 @@ function TitleLines({ value }: { value: string }) {
 }
 
 export function BlogArticleSection({ post }: BlogArticleSectionProps) {
-  const sections = "sections" in post ? post.sections : undefined;
-  const quote = "quote" in post ? post.quote : undefined;
-  const paragraphs = "body" in post && post.body ? post.body : [post.excerpt];
+  const sections = "sections" in post && Array.isArray(post.sections) ? post.sections : undefined;
+  const quote = "quote" in post && typeof post.quote === "string" ? post.quote : undefined;
+  const body = "body" in post ? post.body : undefined;
+  const paragraphs = Array.isArray(body)
+    ? body.filter((item): item is string => typeof item === "string")
+    : typeof body === "string"
+      ? [body]
+      : [post.excerpt];
 
   return (
     <article

@@ -31,6 +31,7 @@ const geistMono = Geist_Mono({
 
 const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 const yandexVerification = process.env.NEXT_PUBLIC_YANDEX_VERIFICATION?.trim();
+const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -64,11 +65,14 @@ export const metadata: Metadata = {
     icon: [{ url: "/icon.png", sizes: "512x512", type: "image/png" }],
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
-  ...(googleVerification || yandexVerification
+  ...(googleVerification || yandexVerification || bingVerification
     ? {
         verification: {
           ...(googleVerification ? { google: googleVerification } : {}),
           ...(yandexVerification ? { yandex: yandexVerification } : {}),
+          ...(bingVerification
+            ? { other: { "msvalidate.01": bingVerification } }
+            : {}),
         },
       }
     : {}),

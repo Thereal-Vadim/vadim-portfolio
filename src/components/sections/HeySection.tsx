@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowIcon } from "@/components/ui/ArrowIcon";
 
-const PORTRAIT_SRC = "/images/vadim-portrait.png";
+const PORTRAIT_SRC = "/images/vadim-portrait.jpg";
 
 export function HeySection() {
   return (
